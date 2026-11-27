@@ -17,7 +17,7 @@
 
 ## Deploy on Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kashif-reza/ijm-student-tools)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kashif-reza/student-tools)
 
 Vercel automatically detects Vite. No extra config needed.
 
